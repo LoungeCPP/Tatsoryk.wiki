@@ -39,8 +39,8 @@ Terms like MUST, SHOULD etc as in [RFC2119](https://tools.ietf.org/html/rfc2119)
 
 **player_spawned** — sent by the server to all connected clients when a player (re)spawns on the map
 - `id` (u32) — ID of the player
-- `x` (f32) — position X of the entity (centre)
-- `y` (f32) — position Y of the entity (centre)
+- `x` (f32) — position X of the player vehicle (centre)
+- `y` (f32) — position Y of the player vehicle (centre)
 
 **player_destroyed** — sent by the server to all connected clients when a player despawns from the map
 - `id` (u32) — ID of the player
