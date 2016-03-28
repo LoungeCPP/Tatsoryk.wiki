@@ -92,7 +92,7 @@ Terms like MUST, SHOULD etc as in [RFC2119](https://tools.ietf.org/html/rfc2119)
 
 To start with, we encode all messages as JSON objects, with the type ID being stored in `type` key, and message properties being stored as another object in `data` key (and that object has key per property), e.g.
 
-```
+```json
 {
     "type": "world_state",
     "data": {
