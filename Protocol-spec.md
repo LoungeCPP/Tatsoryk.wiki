@@ -111,12 +111,11 @@ Newlines and indenting added for example purposes: all the exchanged messages SH
 
 A message is malformed if it:
 * contains unknown `type` value, or
-* contains extra fields, or
 * doesn't contain any required fields, or
 * contains values of types differing from the specification, or
 * doesn't decode properly (or violates JSON specification in any other way)
 
-All malformed messages MUST be rejected.
+All malformed messages MUST be rejected. Additionally, messages containing extra fields MAY be rejected (but the extra fields can also be ignored).
 
 # Transport (WebSocket)
 
